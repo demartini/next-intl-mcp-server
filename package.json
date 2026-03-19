@@ -26,11 +26,20 @@
   },
   "type": "module",
   "scripts": {
+    "lint:check": "ultracite check",
+    "lint:fix": "ultracite fix",
+    "prepare": "husky",
     "type-check": "tsc --noEmit"
   },
   "devDependencies": {
+    "@biomejs/biome": "2.4.8",
+    "@commitlint/cli": "^20.5.0",
+    "@commitlint/config-conventional": "^20.5.0",
     "@types/node": "^25.5.0",
-    "typescript": "^5.9.3"
+    "husky": "^9.1.7",
+    "lint-staged": "^16.4.0",
+    "typescript": "^5.9.3",
+    "ultracite": "7.3.2"
   },
   "packageManager": "pnpm@10.32.1",
   "engines": {
