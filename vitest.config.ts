@@ -16,6 +16,7 @@ export default defineConfig({
         "src/index.ts", // MCP wiring — not unit-testable in isolation
         "src/resources/**", // Static markdown strings — no logic to cover
         "src/prompts/**", // Pure string builders — covered indirectly
+        "src/utils/package-info.ts", // Pure version strings — no logic to cover
       ],
       reporter: ["text", "lcov", "html"],
       reportsDirectory: "./coverage",
