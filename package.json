@@ -29,9 +29,14 @@
   "bin": {
     "next-intl-mcp-server": "dist/index.mjs"
   },
+  "files": [
+    "dist/"
+  ],
   "scripts": {
     "build": "tsdown",
     "build:watch": "tsdown --watch",
+    "changeset:publish": "changeset publish",
+    "changeset:version": "changeset version",
     "inspect": "pnpm dlx @modelcontextprotocol/inspector node dist/index.mjs",
     "lint:check": "ultracite check",
     "lint:fix": "ultracite fix",
@@ -48,6 +53,8 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.4.8",
+    "@changesets/changelog-github": "^0.6.0",
+    "@changesets/cli": "^2.30.0",
     "@commitlint/cli": "^20.5.0",
     "@commitlint/config-conventional": "^20.5.0",
     "@types/node": "^25.5.0",
